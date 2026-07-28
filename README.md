@@ -1,0 +1,11 @@
+# KPSSLab Legal
+
+Public, version-controlled legal and support pages for the KPSSLab iOS app.
+
+- [Privacy Notice](privacy.html)
+- [Terms of Use](terms.html)
+- [Support](support.html)
+- [Content and Rights Reports](rights.html)
+
+The published site contains no analytics, advertising scripts, cookies, or contact forms.
+
