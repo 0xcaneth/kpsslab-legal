@@ -21,25 +21,25 @@
     <main>
       <h1>Gizlilik ve KVKK aydınlatma metni</h1>
       <p class="lede">Bu metin KPSSLab iOS uygulamasının hangi verileri, hangi amaçlarla ve hangi yöntemlerle işlediğini açıklar.</p>
-      <p class="meta">Veri sorumlusu: Can Acar · Yürürlük ve son güncelleme: 28 Temmuz 2026</p>
+      <p class="meta">Veri sorumlusu: Can Acar · Yürürlük ve son güncelleme: 29 Temmuz 2026</p>
 
       <h2>1. Kısa özet</h2>
       <ul>
         <li>KPSSLab’da hesap, reklam, reklam takibi veya kullanıcı davranışı analitiği yoktur.</li>
-        <li>Plan, çalışma oturumları, cevaplar, favoriler, kişisel notlar ve tekrar geçmişi yalnız kullanıcının iPhone’unda tutulur; bulut eşitleme yapılmaz.</li>
-        <li>Abonelik doğrulaması Apple ve RevenueCat, çökme tanısı ise yalnız Release/TestFlight sürümlerinde Sentry üzerinden yürütülür.</li>
+        <li>Plan, çalışma oturumları, cevaplar, favoriler, kişisel notlar ve tekrar geçmişi uygulamanın cihazdaki alanında tutulur; KPSSLab hesabı veya uygulama içi bulut eşitlemesi yoktur.</li>
+        <li>Abonelik doğrulaması Apple’ın StoreKit sistemiyle yürütülür. RevenueCat satın alma eşitlemesi ve Sentry çökme tanısı yalnız ilgili hizmet dağıtım sürümünde yapılandırılmışsa çalışır.</li>
         <li>Bu web sayfasında analiz betiği, reklam, çerez veya iletişim formu yoktur.</li>
       </ul>
 
       <h2>2. İşlenen veri kategorileri, amaç ve yöntem</h2>
       <h3>Cihazdaki çalışma verileri</h3>
-      <p>Onboarding ve plan tercihleri; çalışma oturumları, denemeler ve cevap geçmişi; favoriler; kişisel notlar; tekrar/flashcard geçmişi; uygulama ayarları ve yerel bildirim tercihi cihazdaki yerel veritabanında tutulur. Amaç, kullanıcının seçtiği çalışma akışını ve ilerleme görünümünü sunmaktır. Bu veriler KPSSLab sunucusuna gönderilmez.</p>
+      <p>İlk kurulum ve plan tercihleri; çalışma oturumları, denemeler ve cevap geçmişi; favoriler; kişisel notlar; tekrar kartları ve tekrar geçmişi; uygulama ayarları ve çalışma hatırlatması uygulamanın cihazdaki alanında tutulur. Amaç, kullanıcının seçtiği çalışma akışını ve ilerleme görünümünü sunmaktır. Bu veriler KPSSLab sunucusuna gönderilmez.</p>
 
       <h3>Abonelik ve satın alma doğrulaması</h3>
-      <p>Apple tarafından sağlanan satın alma kaydı, ürün ve abonelik durumu; RevenueCat tarafından oluşturulan ve KPSSLab hesabına bağlanmayan anonim uygulama kimliği; uygulama sürümü, cihaz/işletim sistemi ve hizmetin çalışması için gereken standart ağ bilgileri Apple ve RevenueCat tarafından işlenebilir. Amaç, Pro erişimini satın alma kaydıyla doğrulamak, satın alımları geri yüklemek ve abonelik durumunu göstermek ve yönetmektir.</p>
+      <p>Apple tarafından sağlanan satın alma kaydı, ürün ve abonelik durumu StoreKit üzerinden işlenir. RevenueCat dağıtım sürümünde yapılandırılmışsa, RevenueCat tarafından oluşturulan ve KPSSLab hesabına bağlanmayan anonim uygulama kimliği ile satın alma kaydı, uygulama sürümü, cihaz/işletim sistemi ve hizmetin çalışması için gereken standart ağ bilgileri RevenueCat tarafından da işlenebilir. Amaç, Pro erişimini satın alma kaydıyla doğrulamak ve satın alımları geri yüklemektir.</p>
 
       <h3>Çökme tanısı</h3>
-      <p>Sentry yalnız dağıtım sürümlerindeki çökmeleri teşhis etmek için kullanılır. Çökme izi, hata kodu, uygulama sürümü ve derlemesi, işletim sistemi sürümü, cihaz sınıfı ve kaba özellik adı gibi tanı verileri işlenebilir. Ağ iletişimi sırasında servis sağlayıcı standart teknik ağ bilgilerini, IP adresi dahil, geçici olarak işleyebilir.</p>
+      <p>Sentry dağıtım sürümünde yapılandırılmışsa yalnız çökmeleri teşhis etmek için çalışır. Bu durumda çökme izi, hata kodu, uygulama sürümü ve derlemesi, işletim sistemi sürümü, cihaz sınıfı ve kaba özellik adı gibi tanı verileri işlenebilir. Ağ iletişimi sırasında servis sağlayıcı standart teknik ağ bilgilerini, IP adresi dahil, geçici olarak işleyebilir.</p>
       <p>KPSSLab yapılandırması olay analitiğini, oturum kaydını, ekran görüntüsünü, görünüm ağacını, uygulama takılma ve performans izlemeyi, profil çıkarmayı, ağ breadcrumb’larını ve varsayılan kişisel veri toplamayı kapatır. Soru ve seçenek metni, cevap, çözüm, kişisel not, bildirim metni, kullanıcı adı veya e-posta Sentry olayına eklenmez.</p>
 
       <h3>Destek iletişimi</h3>
@@ -52,7 +52,7 @@
       <p>Veriler; kullanıcıya uygulama ve destek hizmetini sunmak için sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması, veri sorumlusunun hukuki yükümlülüklerini yerine getirmesi, bir hakkın tesisi/kullanılması/korunması ve temel haklara zarar vermemek kaydıyla meşru menfaatler için gerekli olması hukuki sebeplerine dayanılarak işlenir. Ayrı açık rıza gereken yeni bir amaç doğarsa, aydınlatmadan ayrı ve özgür iradeye dayalı izin istenir.</p>
 
       <h2>4. Alıcılar ve yurt dışı aktarım</h2>
-      <p>İşlevin gerektirdiği ölçüde Apple (App Store ve StoreKit), RevenueCat (abonelik altyapısı), Sentry (çökme tanısı), GitHub (bu sayfaların ve ileride yayımlanmış içerik dosyalarının barındırılması) ve kullanıcının seçtiği e-posta sağlayıcısı veri işleyebilir. Bu sağlayıcıların altyapıları Türkiye dışında bulunabilir. Aktarımlar, yürürlükteki mevzuatta öngörülen uygun güvenceler ve gerekli süreçler tamamlanarak yapılır.</p>
+      <p>İşlevin gerektirdiği ölçüde Apple (App Store ve StoreKit), yapılandırılmışsa RevenueCat (satın alma eşitlemesi) ve Sentry (çökme tanısı), GitHub (bu sayfaların ve yayımlanmış içerik dosyalarının barındırılması) ve kullanıcının seçtiği e-posta sağlayıcısı veri işleyebilir. Bu sağlayıcıların altyapıları Türkiye dışında bulunabilir. Uygulanacak aktarım yöntemi ve hukuki dayanak hakkında bilgi, aşağıdaki sağlayıcı politikalarıyla birlikte veri sorumlusundan istenebilir.</p>
       <ul>
         <li><a href="https://www.apple.com/legal/privacy/">Apple Gizlilik Politikası</a></li>
         <li><a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a></li>
@@ -63,8 +63,8 @@
       <h2>5. Saklama ve silme</h2>
       <ul>
         <li>Cihazdaki çalışma verileri, kullanıcı Ayarlar → Yerel veriler → Yerel verileri sıfırla işlemini yapana veya uygulamayı silene kadar cihazda kalır.</li>
-        <li>Apple ve RevenueCat satın alma kayıtlarını kendi saklama politikaları ve yasal yükümlülükleri kapsamında tutar. Yerel verileri sıfırlamak veya uygulamayı silmek App Store aboneliğini iptal etmez.</li>
-        <li>Sentry çökme verileri, hata tanısı ve güvenlik ihtiyacı için gereken süreyle ve servis yapılandırmasındaki saklama süresiyle sınırlı tutulur.</li>
+        <li>Apple ve, yapılandırılmışsa, RevenueCat satın alma kayıtlarını kendi saklama politikaları ve yasal yükümlülükleri kapsamında tutar. Yerel verileri sıfırlamak veya uygulamayı silmek App Store aboneliğini iptal etmez.</li>
+        <li>Sentry yapılandırılmışsa çökme verileri, hata tanısı ve güvenlik ihtiyacı için gereken süreyle ve servis yapılandırmasındaki saklama süresiyle sınırlı tutulur.</li>
         <li>Destek kayıtları talep kapatıldıktan sonra olası uyuşmazlık ve yasal yükümlülükler için gereken süreyle sınırlı tutulur; gereksiz ekler daha erken silinebilir.</li>
       </ul>
 
