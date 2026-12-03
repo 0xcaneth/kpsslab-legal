@@ -21,13 +21,13 @@
     <main>
       <h1>Gizlilik ve KVKK aydınlatma metni</h1>
       <p class="lede">Bu metin KPSSLab iOS uygulamasının hangi verileri, hangi amaçlarla ve hangi yöntemlerle işlediğini açıklar.</p>
-      <p class="meta">Veri sorumlusu: Can Acar · Yürürlük ve son güncelleme: 29 Temmuz 2026</p>
+      <p class="meta">Veri sorumlusu: Can Acar · Yürürlük ve son güncelleme: 3 Aralık 2026</p>
 
       <h2>1. Kısa özet</h2>
       <ul>
-        <li>KPSSLab’da hesap, reklam, reklam takibi veya kullanıcı davranışı analitiği yoktur.</li>
+        <li>KPSSLab’da hesap, reklam veya reklam takibi yoktur. Uygulamanın nasıl kullanıldığını anlamak için TelemetryDeck ile kimliğinizi içermeyen, sınırlı ve toplulaştırılmış kullanım sinyalleri işlenir.</li>
         <li>Plan, çalışma oturumları, cevaplar, favoriler, kişisel notlar ve tekrar geçmişi uygulamanın cihazdaki alanında tutulur; KPSSLab hesabı veya uygulama içi bulut eşitlemesi yoktur.</li>
-        <li>Abonelik doğrulaması Apple’ın StoreKit sistemiyle yürütülür. RevenueCat satın alma eşitlemesi ve Sentry çökme tanısı yalnız ilgili hizmet dağıtım sürümünde yapılandırılmışsa çalışır.</li>
+        <li>Abonelik doğrulaması Apple’ın StoreKit sistemiyle yürütülür. RevenueCat satın alma eşitlemesi, Sentry çökme tanısı ve TelemetryDeck kullanım ölçümü yalnız ilgili hizmet dağıtım sürümünde yapılandırılmışsa çalışır.</li>
         <li>Bu web sayfasında analiz betiği, reklam, çerez veya iletişim formu yoktur.</li>
       </ul>
 
@@ -40,7 +40,11 @@
 
       <h3>Çökme tanısı</h3>
       <p>Sentry dağıtım sürümünde yapılandırılmışsa yalnız çökmeleri teşhis etmek için çalışır. Bu durumda çökme izi, hata kodu, uygulama sürümü ve derlemesi, işletim sistemi sürümü, cihaz sınıfı ve kaba özellik adı gibi tanı verileri işlenebilir. Ağ iletişimi sırasında servis sağlayıcı standart teknik ağ bilgilerini, IP adresi dahil, geçici olarak işleyebilir.</p>
-      <p>KPSSLab yapılandırması olay analitiğini, oturum kaydını, ekran görüntüsünü, görünüm ağacını, uygulama takılma ve performans izlemeyi, profil çıkarmayı, ağ breadcrumb’larını ve varsayılan kişisel veri toplamayı kapatır. Soru ve seçenek metni, cevap, çözüm, kişisel not, bildirim metni, kullanıcı adı veya e-posta Sentry olayına eklenmez.</p>
+      <p>KPSSLab’ın Sentry yapılandırması olay analitiğini, oturum kaydını, ekran görüntüsünü, görünüm ağacını, uygulama takılma ve performans izlemeyi, profil çıkarmayı, ağ breadcrumb’larını ve varsayılan kişisel veri toplamayı kapatır. Soru ve seçenek metni, cevap, çözüm, kişisel not, bildirim metni, kullanıcı adı veya e-posta Sentry olayına eklenmez.</p>
+
+      <h3>Kullanım ölçümü (TelemetryDeck)</h3>
+      <p>TelemetryDeck dağıtım sürümünde yapılandırılmışsa, uygulamanın hangi akışlarının kullanıldığını ve nerede sorun yaşandığını toplu olarak anlamak için sınırlı sayıda kullanım sinyali işlenir: uygulama oturumunun başlaması, ilk kurulumun başlaması ve tamamlanması (seçilen günlük hedef aralığı), çalışma oturumunun başlaması ve tamamlanması (çalışma alanı ve süre aralığı), abonelik ekranının görüntülenmesi, satın alma ve geri yükleme denemelerinin sonucu (plan türü ve başarılı/iptal/hata sonucu) ve kullanıcı metni içermeyen içerik hata kodu. Bu sinyallerle birlikte uygulama ve işletim sistemi sürümü, cihaz modeli, dil/bölge ayarı ve TelemetryDeck’in cihazda oluşturduğu, adınıza veya iletişim bilgilerinize bağlanmayan karma (hash) bir kurulum tanımlayıcısı işlenir.</p>
+      <p>Soru ve seçenek metni, cevaplar, kişisel notlar, serbest metin, e-posta, kesin konum, reklam kimliği (IDFA), ödeme tutarı veya RevenueCat kullanıcı kimliği TelemetryDeck’e gönderilmez. Uygulama takip izni (ATT) istemez; oturum kaydı, ekran kaydı veya kullanıcı profili oluşturulmaz ve veriler başka şirketlerin uygulama veya web siteleriyle birleştirilerek takip amacıyla kullanılmaz.</p>
 
       <h3>Destek iletişimi</h3>
       <p>Kullanıcı e-posta gönderirse e-posta adresi, mesaj içeriği ve isteğe bağlı ekler kullanıcının e-posta sağlayıcısı üzerinden iletilir. Bu bilgiler destek talebini yanıtlamak, hata veya hak bildirimini değerlendirmek ve gerekli kayıt yükümlülüklerini yerine getirmek için işlenir. Kullanıcıdan kişisel notlarını, soru cevaplarını veya gereksiz kişisel verileri göndermemesi istenir.</p>
@@ -52,11 +56,12 @@
       <p>Veriler; kullanıcıya uygulama ve destek hizmetini sunmak için sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması, veri sorumlusunun hukuki yükümlülüklerini yerine getirmesi, bir hakkın tesisi/kullanılması/korunması ve temel haklara zarar vermemek kaydıyla meşru menfaatler için gerekli olması hukuki sebeplerine dayanılarak işlenir. Ayrı açık rıza gereken yeni bir amaç doğarsa, aydınlatmadan ayrı ve özgür iradeye dayalı izin istenir.</p>
 
       <h2>4. Alıcılar ve yurt dışı aktarım</h2>
-      <p>İşlevin gerektirdiği ölçüde Apple (App Store ve StoreKit), yapılandırılmışsa RevenueCat (satın alma eşitlemesi) ve Sentry (çökme tanısı), GitHub (bu sayfaların ve yayımlanmış içerik dosyalarının barındırılması) ve kullanıcının seçtiği e-posta sağlayıcısı veri işleyebilir. Bu sağlayıcıların altyapıları Türkiye dışında bulunabilir. Uygulanacak aktarım yöntemi ve hukuki dayanak hakkında bilgi, aşağıdaki sağlayıcı politikalarıyla birlikte veri sorumlusundan istenebilir.</p>
+      <p>İşlevin gerektirdiği ölçüde Apple (App Store ve StoreKit), yapılandırılmışsa RevenueCat (satın alma eşitlemesi), Sentry (çökme tanısı) ve TelemetryDeck (kullanım ölçümü, Almanya), GitHub (bu sayfaların ve yayımlanmış içerik dosyalarının barındırılması) ve kullanıcının seçtiği e-posta sağlayıcısı veri işleyebilir. Bu sağlayıcıların altyapıları Türkiye dışında bulunabilir. Uygulanacak aktarım yöntemi ve hukuki dayanak hakkında bilgi, aşağıdaki sağlayıcı politikalarıyla birlikte veri sorumlusundan istenebilir.</p>
       <ul>
         <li><a href="https://www.apple.com/legal/privacy/">Apple Gizlilik Politikası</a></li>
         <li><a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a></li>
         <li><a href="https://sentry.io/privacy/">Sentry Privacy Policy</a></li>
+        <li><a href="https://telemetrydeck.com/privacy/">TelemetryDeck Privacy Policy</a></li>
         <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></li>
       </ul>
 
@@ -65,6 +70,7 @@
         <li>Cihazdaki çalışma verileri, kullanıcı Ayarlar → Yerel veriler → Yerel verileri sıfırla işlemini yapana veya uygulamayı silene kadar cihazda kalır.</li>
         <li>Apple ve, yapılandırılmışsa, RevenueCat satın alma kayıtlarını kendi saklama politikaları ve yasal yükümlülükleri kapsamında tutar. Yerel verileri sıfırlamak veya uygulamayı silmek App Store aboneliğini iptal etmez.</li>
         <li>Sentry yapılandırılmışsa çökme verileri, hata tanısı ve güvenlik ihtiyacı için gereken süreyle ve servis yapılandırmasındaki saklama süresiyle sınırlı tutulur.</li>
+        <li>TelemetryDeck yapılandırılmışsa kullanım sinyalleri, toplu kullanım raporları için TelemetryDeck’in saklama politikasındaki süreyle sınırlı tutulur. Uygulamayı silmek cihazdaki kurulum tanımlayıcısını kaldırır.</li>
         <li>Destek kayıtları talep kapatıldıktan sonra olası uyuşmazlık ve yasal yükümlülükler için gereken süreyle sınırlı tutulur; gereksiz ekler daha erken silinebilir.</li>
       </ul>
 
