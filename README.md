@@ -1,6 +1,6 @@
-# KPSSLab Legal
+# Çözdükçe Legal
 
-Public, version-controlled legal and support pages for the KPSSLab iOS app.
+Public, version-controlled legal and support pages for the Çözdükçe iOS app.
 
 - [Privacy Notice](privacy.html)
 - [Terms of Use](terms.html)
