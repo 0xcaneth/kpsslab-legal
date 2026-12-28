@@ -25,7 +25,7 @@
 
       <h2>1. Kısa özet</h2>
       <ul>
-        <li>Çalışmak için hesap gerekmez. Reklam ve reklam takibi yoktur. iPhone uygulamasının nasıl kullanıldığını anlamak için TelemetryDeck ile kimliğinizi içermeyen, sınırlı ve toplulaştırılmış kullanım sinyalleri işlenir.</li>
+        <li>Çalışmak için hesap gerekmez. Reklam ve reklam takibi yoktur. iPhone uygulamasının nasıl kullanıldığını anlamak için TelemetryDeck ile kimliğini içermeyen, sınırlı ve toplulaştırılmış kullanım sinyalleri işlenir.</li>
         <li>Plan, çalışma oturumları, cevaplar, favoriler, kişisel notlar ve tekrar geçmişi uygulamanın cihazdaki alanında tutulur ve sunucumuza gönderilmez. Bulut eşitlemesi yoktur.</li>
         <li>1.0.1 sürümüyle gelen Birlikte bölümü isteğe bağlıdır ve 18 yaş ve üzeri içindir. Bu bölüm için hesap açarsan aşağıda sayılan veriler Almanya’daki sunucumuzda işlenir.</li>
         <li>iPhone’da abonelik doğrulaması Apple’ın StoreKit sistemiyle yürütülür. Satın alma kaydını RevenueCat de işler. Sentry çökme tanısı ve TelemetryDeck kullanım ölçümü yalnız ilgili hizmet dağıtım sürümünde yapılandırılmışsa çalışır.</li>
@@ -34,13 +34,13 @@
 
       <h2>2. İşlenen veri kategorileri, amaç ve yöntem</h2>
       <h3>Cihazdaki çalışma verileri</h3>
-      <p>İlk kurulum ve plan tercihleri; çalışma oturumları, denemeler ve cevap geçmişi; favoriler; kişisel notlar; tekrar kartları ve tekrar geçmişi; uygulama ayarları ve çalışma hatırlatması uygulamanın cihazdaki alanında tutulur. Amaç, kullanıcının seçtiği çalışma akışını ve ilerleme görünümünü sunmaktır. Bu veriler KPSSLab sunucusuna gönderilmez ve Birlikte hesabına aktarılmaz.</p>
+      <p>İlk kurulum ve plan tercihleri; çalışma oturumları, denemeler ve cevap geçmişi; favoriler; kişisel notlar; tekrar kartları ve tekrar geçmişi; uygulama ayarları ve çalışma hatırlatması uygulamanın cihazdaki alanında tutulur. Amaç, kullanıcının seçtiği çalışma akışını ve ilerleme görünümünü sunmaktır. Bu veriler KPSSLab sunucusuna gönderilmez ve Birlikte hesabına aktarılmaz. Hesap açmadan seçtiğin avatar da telefonunda kalır; hesap açarsan hesabına geçer.</p>
 
       <h3>Birlikte bölümü ve hesap (isteğe bağlı)</h3>
       <p>Birlikte bölümü 18 yaş ve üzeri içindir. Hesap iPhone’da Apple ile açılır. E-posta adresini saklamayız. Hesap açarsan şu veriler sunucumuzda işlenir:</p>
       <ul>
         <li>Giriş: Apple’dan gelen kimliğin geri çevrilemeyen özeti; Apple ile girişte erişimi iptal etmek için gereken, şifrelenmiş belirteç.</li>
-        <li>Profil: yaş beyanın, görünen adın, simgen, kimlere görüneceğine dair tercihlerin ve destekte kullanman için rastgele üretilen hesap numaran.</li>
+        <li>Profil: yaş beyanın, görünen adın, hazır avatarlardan seçtiğin avatar (fotoğraf yüklenemez), kimlere görüneceğine dair tercihlerin ve destekte kullanman için rastgele üretilen hesap numaran.</li>
         <li>Oturum: platform, uygulama sürümü, cihaz adı (iPhone’da yalnız “iPhone”), oturumun açılış ve son kullanım zamanı.</li>
         <li>Etkinlik: yarışma, düello, canlı maç ve ortak çalışma cevapların ve sonuçların; birlikte etkinlik yaptığın kişiler; gönderdiğin hazır mesajlar ve mesaj isteklerin.</li>
         <li>Güvenlik: engellediklerin; topluluk kurallarını kabul ettiğin sürüm ve tarih; bildirimler, bildirilen adın veya mesajın kopyası, kararlar ve itirazlar.</li>
@@ -48,18 +48,18 @@
         <li>Ağ: aşırı istekleri sınırlamak için IP adresinin her gün değişen, anahtarlı özeti. Sunucuda ağır bir hata olursa hata kaydına IP adresinin kendisi de yazılabilir.</li>
       </ul>
       <p>Birlikte hesabın açıksa uygulama, kullandığın günlerde hesabını sunucuya sorar. Böylece hesabını kullandığını görür ve başkasının istediği bir silmeyi durdurabiliriz. Çalışma kayıtların bu istekle gönderilmez.</p>
-      <p>Amaç; Birlikte bölümünü çalıştırmak, sonuçları hesaplamak, kötüye kullanımı önlemek ve bildirimleri değerlendirmektir. Diğer katılımcılar görünen adını, simgeni ve birlikte yaptığınız etkinliğin sonucunu görebilir. Bildirimleri moderatör inceler; her bildirime en geç 24 saat içinde bakılır. Kişisel notların ve bireysel çalışma geçmişin kimseye gösterilmez.</p>
+      <p>Amaç; Birlikte bölümünü çalıştırmak, sonuçları hesaplamak, kötüye kullanımı önlemek ve bildirimleri değerlendirmektir. Diğer katılımcılar görünen adını, avatarını ve birlikte yaptığınız etkinliğin sonucunu görebilir. Bildirimleri moderatör inceler; her bildirime en geç 24 saat içinde bakılır. Kişisel notların ve bireysel çalışma geçmişin kimseye gösterilmez.</p>
 
       <h3>Abonelik ve satın alma doğrulaması</h3>
       <p>Apple tarafından sağlanan satın alma kaydı, ürün ve abonelik durumu StoreKit üzerinden işlenir. RevenueCat, kendi oluşturduğu ve KPSSLab hesabına bağlanmayan anonim uygulama kimliği ile satın alma kaydını, uygulama sürümünü, cihaz ve işletim sistemi bilgisini ve standart ağ bilgilerini işler. IP adresinden bulunduğun ülkeyi, yani yaklaşık konumunu çıkarır. Amaç, Pro erişimini satın alma kaydıyla doğrulamak, satın alımları geri yüklemek ve abonelik satışlarını toplu olarak analiz etmektir. Kesin konumun alınmaz. Bu kimlik Birlikte hesabıyla ilişkilendirilmez.</p>
 
       <h3>Çökme tanısı (iPhone)</h3>
-      <p>Sentry dağıtım sürümünde yapılandırılmışsa uygulamanın kararlılığını izlemek için çalışır: çökmeleri, uygulamanın donduğu (yanıt vermediği) anları ve sistemin uygulamayı sonlandırdığı durumları teşhis eder ve çökme yaşamayan oturum oranını hesaplar. Bu durumda çökme veya donma izi, hata kodu, uygulama sürümü ve derlemesi, işletim sistemi sürümü, cihaz sınıfı ve kaba özellik adı gibi tanı verileri ile oturumun başlangıcı, süresi ve çökmeyle bitip bitmediği gibi anonim oturum bilgileri işlenebilir. Oturumlar, Sentry’nin cihazda oluşturduğu ve adınıza veya iletişim bilgilerinize bağlanmayan rastgele bir kurulum tanımlayıcısıyla sayılır. Ağ iletişimi sırasında servis sağlayıcı standart teknik ağ bilgilerini, IP adresi dahil, geçici olarak işleyebilir.</p>
+      <p>Sentry dağıtım sürümünde yapılandırılmışsa uygulamanın kararlılığını izlemek için çalışır: çökmeleri, uygulamanın donduğu (yanıt vermediği) anları ve sistemin uygulamayı sonlandırdığı durumları teşhis eder ve çökme yaşamayan oturum oranını hesaplar. Bu durumda çökme veya donma izi, hata kodu, uygulama sürümü ve derlemesi, işletim sistemi sürümü, cihaz sınıfı ve kaba özellik adı gibi tanı verileri ile oturumun başlangıcı, süresi ve çökmeyle bitip bitmediği gibi anonim oturum bilgileri işlenebilir. Oturumlar, Sentry’nin cihazda oluşturduğu ve adına veya iletişim bilgilerine bağlanmayan rastgele bir kurulum tanımlayıcısıyla sayılır. Ağ iletişimi sırasında servis sağlayıcı standart teknik ağ bilgilerini, IP adresi dahil, geçici olarak işleyebilir.</p>
       <p>KPSSLab’ın Sentry yapılandırması oturum kaydını (ekran kaydı), ekran görüntüsünü, görünüm ağacını, performans izlemeyi (tracing), profil çıkarmayı, ağ breadcrumb’larını ve varsayılan kişisel veri toplamayı kapatır. Soru ve seçenek metni, cevap, çözüm, kişisel not, bildirim metni, kullanıcı adı veya e-posta Sentry olayına eklenmez.</p>
 
 
       <h3>Kullanım ölçümü (TelemetryDeck, iPhone)</h3>
-      <p>TelemetryDeck dağıtım sürümünde yapılandırılmışsa, uygulamanın hangi akışlarının kullanıldığını ve nerede sorun yaşandığını toplu olarak anlamak için sınırlı sayıda kullanım sinyali işlenir: uygulama oturumunun başlaması, ilk kurulumun başlaması ve tamamlanması (seçilen günlük hedef aralığı), çalışma oturumunun başlaması ve tamamlanması (çalışma alanı ve süre aralığı), abonelik ekranının görüntülenmesi, satın alma ve geri yükleme denemelerinin sonucu (plan türü ve başarılı/iptal/hata sonucu) ve kullanıcı metni içermeyen içerik hata kodu. Bu sinyallerle birlikte uygulama ve işletim sistemi sürümü, cihaz modeli, dil/bölge ayarı ve TelemetryDeck’in cihazda oluşturduğu, adınıza veya iletişim bilgilerinize bağlanmayan karma (hash) bir kurulum tanımlayıcısı işlenir.</p>
+      <p>TelemetryDeck dağıtım sürümünde yapılandırılmışsa, uygulamanın hangi akışlarının kullanıldığını ve nerede sorun yaşandığını toplu olarak anlamak için sınırlı sayıda kullanım sinyali işlenir: uygulama oturumunun başlaması, ilk kurulumun başlaması ve tamamlanması (seçilen günlük hedef aralığı), çalışma oturumunun başlaması ve tamamlanması (çalışma alanı ve süre aralığı), abonelik ekranının görüntülenmesi, satın alma ve geri yükleme denemelerinin sonucu (plan türü ve başarılı/iptal/hata sonucu) ve kullanıcı metni içermeyen içerik hata kodu. Bu sinyallerle birlikte uygulama ve işletim sistemi sürümü, cihaz modeli, dil/bölge ayarı ve TelemetryDeck’in cihazda oluşturduğu, adına veya iletişim bilgilerine bağlanmayan karma (hash) bir kurulum tanımlayıcısı işlenir.</p>
       <p>Soru ve seçenek metni, cevaplar, kişisel notlar, serbest metin, e-posta, kesin konum, reklam kimliği (IDFA), ödeme tutarı veya RevenueCat kullanıcı kimliği TelemetryDeck’e gönderilmez. Uygulama takip izni (ATT) istemez; oturum kaydı, ekran kaydı veya kullanıcı profili oluşturulmaz ve veriler başka şirketlerin uygulama veya web siteleriyle birleştirilerek takip amacıyla kullanılmaz.</p>
 
       <h3>Destek iletişimi</h3>
