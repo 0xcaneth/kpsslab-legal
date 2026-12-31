@@ -28,7 +28,7 @@
         <li>Çalışmak için hesap gerekmez. Reklam ve reklam takibi yoktur. Uygulamanın nasıl kullanıldığını anlamak için TelemetryDeck ile kimliğini içermeyen, sınırlı ve toplulaştırılmış kullanım sinyalleri işlenir.</li>
         <li>Plan, çalışma oturumları, cevaplar, favoriler, kişisel notlar ve tekrar geçmişi uygulamanın cihazdaki alanında tutulur ve sunucumuza gönderilmez. Bulut eşitlemesi yoktur.</li>
         <li>1.0.1 sürümüyle gelen Birlikte bölümü isteğe bağlıdır ve 18 yaş ve üzeri içindir. Bu bölüm için hesap açarsan aşağıda sayılan veriler Almanya’daki sunucumuzda işlenir.</li>
-        <li>iPhone’da abonelik doğrulaması Apple’ın StoreKit sistemiyle yürütülür. Satın alma kaydını RevenueCat de işler. Android sürümünde Pro henüz satışta değildir; satın alma verisi işlenmez. Sentry çökme tanısı ve TelemetryDeck kullanım ölçümü yalnız ilgili hizmet dağıtım sürümünde yapılandırılmışsa çalışır.</li>
+        <li>iPhone’da abonelik doğrulaması Apple’ın StoreKit sistemiyle yürütülür. Android’de abonelik doğrulaması Google Play’in ödeme sistemiyle yürütülür. Her iki platformda da satın alma kaydını RevenueCat işler. Kart ve ödeme bilgilerini Apple veya Google alır; bu bilgiler Çözdükçe’ye ulaşmaz. Sentry çökme tanısı ve TelemetryDeck kullanım ölçümü yalnız ilgili hizmet dağıtım sürümünde yapılandırılmışsa çalışır.</li>
         <li>Bu web sayfasında analiz betiği, reklam, çerez veya iletişim formu yoktur.</li>
       </ul>
 
@@ -51,7 +51,7 @@
       <p>Amaç; Birlikte bölümünü çalıştırmak, sonuçları hesaplamak, kötüye kullanımı önlemek ve bildirimleri değerlendirmektir. Diğer katılımcılar görünen adını, avatarını ve birlikte yaptığınız etkinliğin sonucunu görebilir. Bildirimleri moderatör inceler; her bildirime en geç 24 saat içinde bakılır. Kişisel notların ve bireysel çalışma geçmişin kimseye gösterilmez.</p>
 
       <h3>Abonelik ve satın alma doğrulaması</h3>
-      <p>Apple tarafından sağlanan satın alma kaydı, ürün ve abonelik durumu StoreKit üzerinden işlenir. RevenueCat, kendi oluşturduğu ve Çözdükçe hesabına bağlanmayan anonim uygulama kimliği ile satın alma kaydını, uygulama sürümünü, cihaz ve işletim sistemi bilgisini ve standart ağ bilgilerini işler. IP adresinden bulunduğun ülkeyi, yani yaklaşık konumunu çıkarır. Amaç, Pro erişimini satın alma kaydıyla doğrulamak, satın alımları geri yüklemek ve abonelik satışlarını toplu olarak analiz etmektir. Kesin konumun alınmaz. Bu kimlik Birlikte hesabıyla ilişkilendirilmez.</p>
+      <p>Satın alma kaydı, ürün ve abonelik durumu iPhone’da Apple’ın StoreKit sistemi, Android’de Google Play üzerinden işlenir. RevenueCat, kendi oluşturduğu ve Çözdükçe hesabına bağlanmayan anonim uygulama kimliği ile satın alma kaydını, uygulama sürümünü, cihaz ve işletim sistemi bilgisini ve standart ağ bilgilerini işler. IP adresinden bulunduğun ülkeyi, yani yaklaşık konumunu çıkarır. Amaç, Pro erişimini satın alma kaydıyla doğrulamak, satın alımları geri yüklemek ve abonelik satışlarını toplu olarak analiz etmektir. Kesin konumun alınmaz. Bu kimlik Birlikte hesabıyla ilişkilendirilmez.</p>
 
       <h3>Çökme tanısı</h3>
       <p>Sentry dağıtım sürümünde yapılandırılmışsa uygulamanın kararlılığını izlemek için çalışır: çökmeleri, uygulamanın donduğu (yanıt vermediği) anları ve sistemin uygulamayı sonlandırdığı durumları teşhis eder ve çökme yaşamayan oturum oranını hesaplar. Bu durumda çökme veya donma izi, hata kodu, uygulama sürümü ve derlemesi, işletim sistemi sürümü, cihaz sınıfı ve kaba özellik adı gibi tanı verileri ile oturumun başlangıcı, süresi ve çökmeyle bitip bitmediği gibi anonim oturum bilgileri işlenebilir. Oturumlar, Sentry’nin cihazda oluşturduğu ve adına veya iletişim bilgilerine bağlanmayan rastgele bir kurulum tanımlayıcısıyla sayılır. Ağ iletişimi sırasında servis sağlayıcı standart teknik ağ bilgilerini, IP adresi dahil, geçici olarak işleyebilir.</p>
@@ -87,7 +87,7 @@
       <h3>Cihaz, mağaza ve destek kayıtları</h3>
       <ul>
         <li>Cihazdaki çalışma verileri, kullanıcı Ayarlar → Yerel veriler → Yerel verileri sıfırla işlemini yapana veya uygulamayı silene kadar cihazda kalır.</li>
-        <li>Apple ve RevenueCat satın alma kayıtlarını kendi saklama politikaları ve yasal yükümlülükleri kapsamında tutar. Yerel verileri sıfırlamak veya uygulamayı silmek App Store aboneliğini iptal etmez.</li>
+        <li>Apple, Google ve RevenueCat satın alma kayıtlarını kendi saklama politikaları ve yasal yükümlülükleri kapsamında tutar. Yerel verileri sıfırlamak veya uygulamayı silmek App Store veya Google Play aboneliğini iptal etmez.</li>
         <li>Sentry yapılandırılmışsa çökme, donma ve oturum verileri, hata tanısı ve güvenlik ihtiyacı için gereken süreyle ve servis yapılandırmasındaki saklama süresiyle sınırlı tutulur.</li>
         <li>TelemetryDeck yapılandırılmışsa kullanım sinyalleri, toplu kullanım raporları için TelemetryDeck’in saklama politikasındaki süreyle sınırlı tutulur. Uygulamayı silmek cihazdaki kurulum tanımlayıcısını kaldırır.</li>
         <li>Destek kayıtları talep kapatıldıktan sonra olası uyuşmazlık ve yasal yükümlülükler için gereken süreyle sınırlı tutulur; gereksiz ekler daha erken silinebilir.</li>
@@ -129,7 +129,7 @@
       <p>Birlikte hesabın varsa sunucudaki hesap kaydını uygulamadaki Hesap ekranından dosya olarak indirebilirsin. Başvurular <a href="mailto:kpsslab.app@gmail.com">kpsslab.app@gmail.com</a> adresine “Çözdükçe KVKK Başvurusu” konusu ile gönderilebilir. Talebin niteliğine göre kimliğin ve talep sahipliğinin güvenli biçimde doğrulanması istenebilir. Başvurular mevzuattaki süre içinde, en geç 30 gün içinde yanıtlanır.</p>
 
       <h2>7. Çocuklar ve sınav adayları</h2>
-      <p>Çözdükçe genel kitleye yönelik bir sınava hazırlık aracıdır. Yaşa bağlı bir satın alma kısıtı varsa Apple’ın aile ve satın alma izinleri uygulanır.</p>
+      <p>Çözdükçe genel kitleye yönelik bir sınava hazırlık aracıdır. Yaşa bağlı bir satın alma kısıtı varsa Apple’ın veya Google’ın aile ve satın alma izinleri uygulanır.</p>
       <p>Birlikte bölümünü 18 yaşından küçükler kullanamaz. Yaşı senin beyanından öğreniriz, ayrıca doğrulamayız. 18 yaşından küçük olduğunu söylersen Birlikte sana açılmaz. Yaş beyanın ve Apple veya Google kimliğinin özeti, hesabın durdukça ve hesabını sildikten sonra 12 ay daha sunucumuzda kalır. Bunun amacı, yaş sınırının yeni bir hesapla aşılmasını önlemektir. Hesabındaki diğer veriler, silme isteğinden sonra en geç 30 gün içinde silinir.</p>
 
       <h2>8. Değişiklikler</h2>
